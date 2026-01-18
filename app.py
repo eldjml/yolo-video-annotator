@@ -76,7 +76,7 @@ def process_video():
 
     try:
         # Run YOLO prediction
-        model = YOLO("yolov8l.pt")
+        model = YOLO("yolov8n.pt")
         model.predict(
             source=str(input_path),
             conf=conf,
